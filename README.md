@@ -51,7 +51,7 @@ Microsoft Office 365, Gemini Pro, Capcut,  Apple Music<br>
 Google Ai Pro 3 Months, 6 months<br>
 22) https://t.me/kingpremiumai_bot?start=_tgr_IhlGSa04NDdl | VNĐ, USDT<br>
 US Edu Email, Gmail, Hotmail, Kling, Jetbrains, Brave VPN, Azure, ChatGPT, LinkedIn
-* Working 25-Nov-2026<br>
+* Working 01-Dec-2026<br>
 
 
 **Directory of Google One offers:** <br>
@@ -151,6 +151,9 @@ Fixed: Purchase on your Mobile & Leave group on `https://myaccount.google.com/pe
 5) Advanced Proxy Rotator: `https://github.com/0xMubashar/Advanced-Proxy-Rotator`
 6) Free 3 months SurfShark VPN
 `https://surfshark.club/friend/fpSpANFp`<br>
+Try SurfShark VPN 7-day free trial today for $0.00<br>
+`https://surfshark.com/vpn-free-trial`<br>
+![Surfshark free 7 days](https://surfshark.com/wp-content/uploads/2026/07/vpn_free_trial_en.png)
 
 # Antidetect Browser
 Dolphin, Vision, CamouFox
