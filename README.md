@@ -144,7 +144,7 @@ Fixed: Your card must have at least $10.
 Fixed: Purchase on your Mobile & Leave group on `https://myaccount.google.com/people-and-sharing`
 
 # Free VPN/Proxy to hide your IP address
-1) VPN: Kaspersky Premium with Unlimited VPN: <br>https://www.kaspersky.com/downloads/premium-free-trial-2<br>
+1) VPN: Kaspersky Premium with Unlimited VPN: <br>`https://www.kaspersky.com/downloads/premium-free-trial`<br>
 2) Urban VPN : https://www.urban-vpn.com/
 3) tuxlerVPN - Residential & High-Performance VPN: https://www.tuxlervpn.com
 4) Free 10 Proxy daily: https://webshare.io<br>
