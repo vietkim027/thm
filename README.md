@@ -151,7 +151,7 @@ Fixed: Purchase on your Mobile & Leave group on `https://myaccount.google.com/pe
 5) Advanced Proxy Rotator: `https://github.com/0xMubashar/Advanced-Proxy-Rotator`
 6) Free 3 months SurfShark VPN
 `https://surfshark.club/friend/fpSpANFp`<br>
-Try SurfShark VPN 7-day free trial today for $0.00<br>
+7) Try SurfShark VPN 7-day free trial today for $0.00<br>
 `https://surfshark.com/vpn-free-trial`<br>
 ![Surfshark free 7 days](https://surfshark.com/wp-content/uploads/2026/07/vpn_free_trial_en.png)
 
