@@ -145,13 +145,12 @@ Fixed: Purchase on your Mobile & Leave group on `https://myaccount.google.com/pe
 
 # Free VPN/Proxy to hide your IP address
 1) VPN: Kaspersky Premium with Unlimited VPN: <br>`https://www.kaspersky.com/downloads/premium-free-trial`<br>
-2) Urban VPN : https://www.urban-vpn.com/
 3) tuxlerVPN - Residential & High-Performance VPN: https://www.tuxlervpn.com
-4) Free 10 Proxy daily: https://webshare.io<br>
+4) Free 10 Proxy daily: [https://webshare.io](https://www.webshare.io/?referral_code=t2py1r13x8v3)<br>
 5) Advanced Proxy Rotator: `https://github.com/0xMubashar/Advanced-Proxy-Rotator`
 6) Free 3 months SurfShark VPN
 `https://surfshark.club/friend/fpSpANFp`<br>
-7) Try SurfShark VPN 7-day free trial today for $0.00<br>
+Try SurfShark VPN 7-day free trial today for $0.00<br>
 `https://surfshark.com/vpn-free-trial`<br>
 ![Surfshark free 7 days](https://surfshark.com/wp-content/uploads/2026/07/vpn_free_trial_en.png)
 
