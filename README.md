@@ -51,11 +51,14 @@ Microsoft Office 365, Gemini Pro, Capcut,  Apple Music<br>
 Google Ai Pro 3 Months, 6 months<br>
 22) https://t.me/kingpremiumai_bot?start=_tgr_IhlGSa04NDdl | VNĐ, USDT<br>
 US Edu Email, Gmail, Hotmail, Kling, Jetbrains, Brave VPN, Azure, ChatGPT, LinkedIn
-* Working 01-Dec-2026<br>
-
+* Working 13-Dec-2026<br>
 
 **Directory of Google One offers:** <br>
 `https://support.google.com/googleone/thread/458301653`<br>
+
+# MUSE AI Tips
+1) Free 3 Billion Tokens: https://t.me/sondevstorebot?start=ref_5801955911
+2) Free 4 Billion Tokens: https://t.me/KeyCraftShopBot?start=REF-28035B03
 
 # Newest OFFER Today
 
